@@ -3,6 +3,7 @@
 //   R2 bucket  -> FILES
 //   Variable   -> PUBLIC_BASE = URL pública del bucket (dominio r2.dev o dominio propio)
 //   Variable   -> ALLOWED_ORIGIN = dominio donde está publicada la página (ej. https://ruvolt.pe)
+//                 Solo para pruebas puede ser "*" (acepta cualquier origen); no lo dejes así en producción.
 
 const MAX_FILE = 50 * 1024 * 1024; // 50 MB por archivo
 const MAX_FILES = 10;
@@ -10,9 +11,9 @@ const MAX_FILES = 10;
 export default {
   async fetch(req, env) {
     const origin = req.headers.get("Origin") || "";
-    const allowed = origin === env.ALLOWED_ORIGIN;
+    const allowed = env.ALLOWED_ORIGIN === "*" || origin === env.ALLOWED_ORIGIN;
     const cors = {
-      "Access-Control-Allow-Origin": allowed ? origin : env.ALLOWED_ORIGIN,
+      "Access-Control-Allow-Origin": env.ALLOWED_ORIGIN === "*" ? "*" : (allowed ? origin : env.ALLOWED_ORIGIN),
       "Access-Control-Allow-Methods": "POST, OPTIONS",
       "Access-Control-Allow-Headers": "Content-Type",
     };
