@@ -323,13 +323,18 @@ const menu=document.getElementById('menu'),nav=document.getElementById('nav');me
 })();
 </script>
 <script>
-(()=>{const f=document.getElementById("contactForm");if(!f)return;const st=document.getElementById("formStatus"),fl=document.getElementById("files"),WA="51995283839";
+(()=>{const f=document.getElementById("contactForm");if(!f)return;const st=document.getElementById("formStatus"),fl=document.getElementById("files"),WA="51995283839",UPLOAD_URL="";
 f.addEventListener("submit",async e=>{e.preventDefault();if(!f.checkValidity()){f.reportValidity();return}
 const d=new FormData(f),em=(d.get("email")||"").trim();
 let t=`Hola RuVolt, soy ${d.get("name").trim()} (${d.get("phone").trim()}).\nSolicito cotización: ${f.service.value}.\n\nMensaje: ${d.get("message").trim()}`;if(em)t+=`\nCorreo: ${em}`;
-const files=[...fl.files];
-if(files.length&&navigator.canShare&&navigator.canShare({files})){try{await navigator.share({text:t,files});f.reset();st.hidden=false;st.textContent="Listo. Elige WhatsApp y el contacto de RuVolt para enviar tu mensaje con los archivos.";return}catch(err){if(err.name==="AbortError")return}}
-window.open(`https://wa.me/${WA}?text=${encodeURIComponent(t)}`,"_blank","noopener");st.hidden=false;
-st.textContent=files.length?"Se abrió WhatsApp con tu mensaje. Toca el icono 📎 del chat y adjunta tus fotos o videos antes de enviar.":"Se abrió WhatsApp con tu mensaje. Revísalo y envíalo para completar tu solicitud.";f.reset()})})();
+const files=[...fl.files];let aviso="";
+if(files.length){
+  if(UPLOAD_URL){st.hidden=false;st.textContent="Subiendo tus fotos o videos…";
+    try{const up=new FormData();files.forEach(x=>up.append("files",x));const r=await fetch(UPLOAD_URL,{method:"POST",body:up});if(!r.ok)throw 0;const {urls}=await r.json();t+=`\n\nFotos o videos:\n${urls.join("\n")}`}
+    catch(_){aviso=" No pudimos subir los archivos: adjúntalos en el chat de WhatsApp."}
+  }else aviso=" Adjunta tus fotos o videos en el chat de WhatsApp."
+}
+window.open(`https://wa.me/${WA}?text=${encodeURIComponent(t)}`,"_blank","noopener");
+st.hidden=false;st.textContent="Se abrió WhatsApp con tu mensaje."+(aviso||" Revísalo y envíalo para completar tu solicitud.");f.reset()})})();
 </script>
 </body></html>
