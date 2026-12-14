@@ -45,10 +45,10 @@ footer{border-top:1px solid var(--line);padding:28px 0;color:#89919c;font-size:1
 @media(max-width:900px){.detail{grid-template-columns:1fr;gap:22px;padding:42px 0}.detail-art{height:220px;font-size:72px;transform:none}}
 
 /* Iconos y logotipos con movimiento suave */
-@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
-.brand img,.hero-logo,.ico,.detail-art>span,.schematic svg,.zone-badge svg{animation:bob 4.5s ease-in-out infinite;will-change:transform}
+@keyframes bob{0%,100%{transform:translateY(0) rotate(0) scale(1)}25%{transform:translateY(-12px) rotate(-6deg) scale(1.05)}50%{transform:translateY(-4px) rotate(5deg) scale(.97)}75%{transform:translateY(-14px) rotate(-3deg) scale(1.03)}}
+.brand img,.hero-logo,.ico,.detail-art>span,.schematic svg,.zone-badge svg{animation:bob 3.6s ease-in-out infinite;will-change:transform}
 .service:nth-child(2n) .ico,.detail:nth-child(2n) .detail-art>span,.benefit:nth-child(2n) .ico{animation-delay:-1.8s}
-.service:nth-child(3n) .ico,.detail:nth-child(3n) .detail-art>span{animation-delay:-3s;animation-duration:5.5s}
+.service:nth-child(3n) .ico,.detail:nth-child(3n) .detail-art>span{animation-delay:-2.2s;animation-duration:4.8s}
 @media (prefers-reduced-motion: reduce){.brand img,.hero-logo,.ico,.detail-art>span,.schematic svg,.zone-badge svg{animation:none}}
 </style>
 </head>
