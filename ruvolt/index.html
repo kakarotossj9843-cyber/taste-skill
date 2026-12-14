@@ -1,243 +1,92 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>RuVolt | Soluciones eléctricas comerciales en Sullana</title>
-  <meta name="description" content="RuVolt ofrece instalación y mantenimiento eléctrico comercial en Sullana para locales y negocios. Explicamos cada trabajo con claridad y te enviamos una cotización después de la visita técnica.">
-  <meta name="theme-color" content="#0a0d12">
-  <meta property="og:title" content="RuVolt | Soluciones eléctricas comerciales en Sullana">
-  <meta property="og:description" content="Soluciones eléctricas comerciales claras y confiables. Solicita tu cotización o coordina una visita técnica.">
-  <meta property="og:type" content="website">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23d4ff3a'/%3E%3Cpath d='M18 4 8 18h7l-2 10 11-15h-7z' fill='%230a0d12'/%3E%3C/svg%3E">
-  <link rel="stylesheet" href="styles.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#080a0d">
+<meta name="description" content="RUVolt Soluciones Eléctricas. Instalaciones, mantenimiento industrial, tableros, automatización y emergencias eléctricas en todo el Perú.">
+<title>RUVolt | Soluciones Eléctricas</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#080a0d;--panel:#11151b;--gold:#f6bd35;--gold2:#ffdf82;--muted:#a6adb8;--white:#f7f8fa;--line:#252b34}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--white);font-family:'DM Sans',sans-serif}a{color:inherit;text-decoration:none}.wrap{width:min(1160px,92%);margin:auto}
+header{position:sticky;top:0;z-index:20;background:#080a0de8;backdrop-filter:blur(16px);border-bottom:1px solid #ffffff12}
+.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{display:flex;align-items:center;gap:12px;font-family:'Space Grotesk';font-weight:700;letter-spacing:.04em}.brand img{width:72px;height:48px;object-fit:cover;object-position:center;border-radius:7px}.brand span{font-size:14px}.brand b{color:var(--gold)}nav{display:flex;gap:25px;color:#c6cbd2;font-size:13px}nav a:hover{color:var(--gold)}.navcta,.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:12px 18px;border-radius:8px;font-weight:700;font-size:13px;transition:.2s}.navcta,.btn.primary{background:linear-gradient(135deg,var(--gold2),#d99113);color:#15110a}.btn:hover,.navcta:hover{transform:translateY(-2px);filter:brightness(1.08)}.menu{display:none;background:none;border:1px solid var(--line);color:white;padding:9px;border-radius:8px}
+.hero{min-height:670px;display:grid;grid-template-columns:1.02fr .98fr;align-items:center;gap:20px;padding:65px 0 75px;position:relative;overflow:hidden}.hero:before{content:"";position:absolute;width:550px;height:550px;border-radius:50%;background:#f5b82b0c;filter:blur(65px);right:4%;top:7%;pointer-events:none}.eyebrow{color:var(--gold);font-size:11px;letter-spacing:.22em;text-transform:uppercase;font-weight:700;display:flex;align-items:center;gap:10px}.eyebrow:before{content:"";width:27px;height:1px;background:var(--gold)}h1,h2,h3{font-family:'Space Grotesk',sans-serif;margin:0;line-height:1.08}h1{font-size:clamp(42px,6vw,72px);letter-spacing:-.055em;margin:22px 0}h1 em{font-style:normal;color:var(--gold)}.lead{font-size:17px;line-height:1.75;color:var(--muted);max-width:540px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}.btn.secondary{border:1px solid #59606b;color:#fff}.trust{display:flex;gap:24px;flex-wrap:wrap;margin-top:42px;color:#b9c0ca;font-size:12px}.trust span:before{content:"✦";color:var(--gold);margin-right:8px}
+.scene{height:480px;position:relative;border:1px solid #ffffff12;border-radius:24px;background:radial-gradient(circle at 50% 42%,#2b2517 0,#11151b 44%,#0b0e12 75%);overflow:hidden;box-shadow:0 25px 90px #0009}.scene canvas{width:100%;height:100%;display:block}.scene-label{position:absolute;bottom:18px;left:20px;background:#090c10b8;border:1px solid #ffffff20;border-radius:9px;padding:10px 13px;font-size:11px;color:#d8dce2;backdrop-filter:blur(8px)}.scene-label b{color:var(--gold);display:block;font-size:10px;letter-spacing:.14em;margin-bottom:4px}.orbital{position:absolute;inset:0;pointer-events:none;background:linear-gradient(120deg,transparent 45%,#f6bd3510 50%,transparent 55%)}
+section{padding:88px 0}.section-head{max-width:650px;margin-bottom:38px}.section-head h2{font-size:clamp(30px,4vw,46px);margin:15px 0}.section-head p{color:var(--muted);line-height:1.7}.services{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.service{background:linear-gradient(145deg,#151a21,#0d1015);border:1px solid var(--line);padding:23px;border-radius:14px;min-height:190px;transition:.25s}.service:hover{transform:translateY(-5px);border-color:#dca52c88;box-shadow:0 18px 35px #0005}.ico{width:43px;height:43px;border-radius:12px;background:#f6bd3518;color:var(--gold);display:grid;place-items:center;font-size:22px;margin-bottom:22px}.service h3{font-size:17px;margin-bottom:10px}.service p{color:var(--muted);font-size:13px;line-height:1.6;margin:0}
+.band{background:linear-gradient(110deg,#17150f,#11151b 55%,#17130b);border-block:1px solid #ffffff12}.band-grid{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}.band h2{font-size:clamp(30px,4vw,44px);margin:15px 0}.band p{color:var(--muted);line-height:1.8}.ticks{display:grid;grid-template-columns:1fr 1fr;gap:13px;margin-top:24px}.ticks span{font-size:13px;color:#e1e4e8}.ticks span:before{content:"✓";color:var(--gold);margin-right:9px}.panel{border:1px solid #ffffff18;border-radius:18px;padding:27px;background:linear-gradient(145deg,#1a1e24,#0e1116)}.panel-top{display:flex;justify-content:space-between;align-items:center;color:#b8c0cb;font-size:11px;letter-spacing:.12em}.status{color:#91d6a3}.schematic{height:210px;margin:20px 0;position:relative;display:grid;place-items:center;background:radial-gradient(circle,#f6bd3510,transparent 60%);border-radius:12px}.schematic svg{width:90%;height:90%}.panel-foot{display:flex;justify-content:space-between;border-top:1px solid var(--line);padding-top:16px;color:#aab2bd;font-size:11px}.contact{display:grid;grid-template-columns:.9fr 1.1fr;gap:45px}.contact h2{font-size:clamp(32px,4vw,48px);margin:15px 0}.contact p{color:var(--muted);line-height:1.7}.contact-card{background:var(--panel);border:1px solid var(--line);padding:27px;border-radius:16px}.contact-row{display:flex;gap:14px;align-items:center;padding:17px 0;border-bottom:1px solid var(--line)}.contact-row:last-child{border:0}.contact-row .ico{margin:0;flex:none}.contact-row small{display:block;color:var(--muted);margin-bottom:4px}.contact-row b{font-size:14px}
+footer{border-top:1px solid var(--line);padding:28px 0;color:#89919c;font-size:12px}.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.wa-float{position:fixed;right:20px;bottom:20px;z-index:30;background:#1dbf70;color:#07170e;border-radius:50px;padding:15px 19px;font-weight:800;box-shadow:0 10px 30px #0008;font-size:13px}
+@media(max-width:900px){.hero{grid-template-columns:1fr;padding-top:55px}.scene{height:390px}.services{grid-template-columns:repeat(2,1fr)}.band-grid,.contact{grid-template-columns:1fr}.band-grid{gap:25px}}
+@media(max-width:620px){.nav{height:66px}.brand img{width:60px;height:40px}nav{display:none;position:absolute;top:66px;left:0;right:0;padding:20px 5%;background:#0b0e12;flex-direction:column;border-bottom:1px solid var(--line)}nav.open{display:flex}.navcta{display:none}.menu{display:block}.hero{min-height:auto;padding:55px 0}.scene{height:310px}.lead{font-size:15px}.services{grid-template-columns:1fr 1fr}.service{padding:17px;min-height:175px}.service h3{font-size:15px}section{padding:65px 0}.ticks{grid-template-columns:1fr}.wa-float{right:12px;bottom:12px;padding:13px 15px}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto;transition:none!important}}
+</style>
 </head>
 <body>
-  <a class="skip-link" href="#main">Ir al contenido</a>
-
-  <header class="site-header" id="top">
-    <div class="wrap nav">
-      <a class="brand" href="#top" aria-label="RuVolt, inicio">
-        <img src="assets/ruvolt-logo.jpg" width="1000" height="563" alt="RuVolt, Soluciones Eléctricas">
-      </a>
-      <nav aria-label="Principal" class="nav-links">
-        <a href="#servicios">Servicios</a>
-        <a href="#por-que">Por qué RuVolt</a>
-        <a href="#proceso">Cómo trabajamos</a>
-        <a href="#zona">Zona</a>
-        <a href="#contacto">Contacto</a>
-      </nav>
-      <a class="btn btn-small" href="#contacto">Solicitar cotización</a>
-    </div>
-  </header>
-
-  <main id="main">
-    <!-- 1. PORTADA -->
-    <section class="hero" aria-labelledby="hero-title">
-      <div class="hero-bg" aria-hidden="true">
-        <svg class="hero-lines" viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid slice">
-          <g fill="none" stroke="currentColor" stroke-width="1.2">
-            <path d="M-20 140 H260 L300 180 H520 L560 140 H820 L860 100 H1220"/>
-            <path d="M-20 420 H180 L220 460 H460 L500 420 H700 L740 380 H1000 L1040 420 H1220"/>
-            <path d="M-20 660 H340 L380 620 H640 L680 660 H940 L980 700 H1220"/>
-            <path d="M260 140 V60 M520 180 V300 M820 100 V0 M700 420 V560 M180 420 V300"/>
-          </g>
-          <g fill="currentColor">
-            <circle cx="260" cy="140" r="4"/><circle cx="520" cy="180" r="4"/><circle cx="820" cy="100" r="4"/>
-            <circle cx="180" cy="420" r="4"/><circle cx="460" cy="420" r="4"/><circle cx="700" cy="420" r="4"/>
-            <circle cx="340" cy="660" r="4"/><circle cx="640" cy="660" r="4"/>
-          </g>
-        </svg>
-      </div>
-
-      <div class="wrap hero-grid">
-        <div class="hero-copy">
-          <img class="hero-logo" src="assets/ruvolt-logo.jpg" width="1000" height="563" alt="Logotipo de RuVolt, Soluciones Eléctricas, con el lema Conectando tus ideas con energía">
-          <p class="eyebrow">Soluciones eléctricas comerciales en Sullana</p>
-          <h1 id="hero-title">Soluciones eléctricas confiables para tu negocio en Sullana</h1>
-          <p class="lead">Te explicamos qué hace falta, cuánto cuesta y cuándo se hará. Trabajo ordenado, comunicación clara y un resultado que puedas revisar.</p>
-          <div class="cta-row">
-            <a class="btn btn-primary" href="#contacto">Solicitar cotización</a>
-            <a class="btn btn-ghost wa-link" href="#contacto" data-wa="+51 995 283 839">Coordinar visita técnica</a>
-          </div>
-          <p class="fine">Respondemos tu solicitud con los datos que nos compartas.</p>
-        </div>
-
-        <div class="scene" aria-hidden="true">
-          <div class="board">
-            <div class="board-bar"><span>Tablero comercial</span><span class="status"><i></i>Ilustración</span></div>
-            <ul class="breakers">
-              <li><span class="bk-label">Consulta</span><b class="on"></b></li>
-              <li><span class="bk-label">Visita técnica</span><b class="on"></b></li>
-              <li><span class="bk-label">Cotización clara</span><b class="on"></b></li>
-              <li><span class="bk-label">Trabajo ordenado</span><b class="on"></b></li>
-            </ul>
-            <div class="board-cable"></div>
-          </div>
-          <p class="scene-note">Ilustración decorativa, no corresponde a un trabajo realizado.</p>
-        </div>
-      </div>
-    </section>
-
-    <!-- 2. SERVICIOS -->
-    <section id="servicios" class="section" aria-labelledby="servicios-title">
-      <div class="wrap">
-        <header class="section-head">
-          <p class="eyebrow">Servicios</p>
-          <h2 id="servicios-title">Servicios eléctricos para locales y negocios</h2>
-          <p class="muted">Trabajamos con cada cliente después de evaluar el lugar, para acordar un alcance claro antes de empezar.</p>
-        </header>
-
-        <ul class="cards services">
-          <li class="card">
-            <span class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.8-.7-.7-2.8z"/></svg></span>
-            <h3>Mantenimiento de instalaciones eléctricas comerciales</h3>
-            <p>Realizamos trabajos de mantenimiento eléctrico en locales y negocios, de acuerdo con las necesidades del cliente y el alcance definido tras evaluar el lugar.</p>
-          </li>
-          <li class="card">
-            <span class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 10h18M5 10V6a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v4M7 10v10M17 10v10"/></svg></span>
-            <h3>Instalación de sistemas eléctricos comerciales</h3>
-            <p>Realizamos instalaciones eléctricas para locales y negocios según los requerimientos del proyecto y las condiciones del lugar.</p>
-          </li>
-          <li class="card">
-            <span class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h3M8 12h3M8 16h3M14 8h2M14 12h2M14 16h2"/></svg></span>
-            <span class="tag">[CONFIRMAR]</span>
-            <h3>Reparación de tableros eléctricos</h3>
-            <p>Revisamos y reparamos tableros eléctricos comerciales para atender fallas o componentes deteriorados. El trabajo y los materiales se definen después de evaluar el tablero.</p>
-          </li>
-          <li class="card">
-            <span class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="7" width="13" height="10" rx="2"/><path d="M16 11l5-3v8l-5-3"/></svg></span>
-            <span class="tag">[CONFIRMAR]</span>
-            <h3>Instalación de cámaras de seguridad</h3>
-            <p>Instalamos cámaras de seguridad para negocios y locales comerciales.</p>
-          </li>
-        </ul>
-        <p class="muted small">Atendemos locales y negocios en Sullana.</p>
-      </div>
-    </section>
-
-    <!-- 3. POR QUÉ RUVOLT -->
-    <section id="por-que" class="section band" aria-labelledby="porque-title">
-      <div class="wrap">
-        <header class="section-head">
-          <p class="eyebrow">Por qué elegir RuVolt</p>
-          <h2 id="porque-title">Un servicio claro de principio a fin</h2>
-        </header>
-        <div class="benefits">
-          <article class="benefit">
-            <span class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/></svg></span>
-            <h3>Atención clara</h3>
-            <p>Te explicamos en lenguaje simple qué encontramos, qué proponemos y por qué.</p>
-          </article>
-          <article class="benefit">
-            <span class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h10M4 17h7"/></svg></span>
-            <h3>Trabajo ordenado</h3>
-            <p>Cuidamos el área de trabajo, la señalizamos y dejamos todo limpio al terminar.</p>
-          </article>
-          <article class="benefit">
-            <span class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg></span>
-            <h3>Comunicación profesional</h3>
-            <p>Avisamos cambios de fecha o alcance antes de hacerlos, no después.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- 4. CÓMO TRABAJAMOS -->
-    <section id="proceso" class="section" aria-labelledby="proceso-title">
-      <div class="wrap">
-        <header class="section-head">
-          <p class="eyebrow">Cómo trabajamos</p>
-          <h2 id="proceso-title">De la consulta al trabajo terminado</h2>
-        </header>
-        <ol class="steps">
-          <li><span class="step-num">01</span><h3>Consulta inicial</h3><p>Nos cuentas qué necesitas, en qué local y cuándo lo necesitas.</p></li>
-          <li><span class="step-num">02</span><h3>Visita técnica</h3><p>Coordinamos una visita al local para evaluar las instalaciones eléctricas y conocer el alcance del trabajo. La visita técnica tiene un costo de S/ 15, que te informaremos antes de agendarla.</p></li>
-          <li><span class="step-num">03</span><h3>Evaluación y cotización</h3><p>Con la información de la visita preparamos una propuesta por escrito, con lo que incluye y lo que no.</p></li>
-          <li><span class="step-num">04</span><h3>Ejecución del trabajo</h3><p>Ejecutamos lo acordado, avisamos avances, probamos el trabajo y te explicamos el resultado antes de cerrar.</p></li>
-        </ol>
-      </div>
-    </section>
-
-    <!-- 5. ZONA -->
-    <section id="zona" class="section band" aria-labelledby="zona-title">
-      <div class="wrap zone">
-        <div>
-          <p class="eyebrow">Zona de atención</p>
-          <h2 id="zona-title">Trabajamos en Sullana</h2>
-          <p class="muted">Indícanos tu dirección o una referencia al pedir la cotización y te confirmamos la visita.</p>
-        </div>
-        <div class="zone-badge" aria-hidden="true">
-          <svg viewBox="0 0 24 24"><path d="M12 21s-6-5.3-6-10a6 6 0 0 1 12 0c0 4.7-6 10-6 10z"/><circle cx="12" cy="11" r="2.2"/></svg>
-          <span>Sullana</span>
-        </div>
-      </div>
-    </section>
-
-    <!-- 6. CONTACTO -->
-    <section id="contacto" class="section" aria-labelledby="contacto-title">
-      <div class="wrap contact-grid">
-        <div>
-          <p class="eyebrow">Contacto</p>
-          <h2 id="contacto-title">Solicita tu cotización</h2>
-          <p class="muted">Cuéntanos lo esencial. Te respondemos con el siguiente paso.</p>
-          <ul class="contact-list">
-            <li>
-              <span class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg></span>
-              <a id="tel-link" href="#contacto" data-tel="+51 995 283 839">+51 995 283 839</a>
-            </li>
-            <li>
-              <span class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 6h18v12H3zM3 7l9 6 9-6"/></svg></span>
-              <a href="mailto:777@gmail.com">777@gmail.com</a>
-            </li>
-          </ul>
-          <a class="btn btn-whatsapp wa-link" href="#contacto" data-wa="+51 995 283 839">Hablar por WhatsApp</a>
-        </div>
-
-        <form class="quote-form" id="quote-form" novalidate data-endpoint="">
-          <h3>Pide tu cotización</h3>
-          <div class="field">
-            <label for="f-name">Nombre <span class="req" aria-hidden="true">*</span></label>
-            <input id="f-name" name="name" type="text" autocomplete="name" required aria-describedby="err-name">
-            <p class="error" id="err-name" hidden>Escribe tu nombre.</p>
-          </div>
-          <div class="field">
-            <label for="f-contact">Teléfono o correo <span class="req" aria-hidden="true">*</span></label>
-            <input id="f-contact" name="contact" type="text" autocomplete="tel" required aria-describedby="err-contact">
-            <p class="error" id="err-contact" hidden>Indícanos un teléfono o un correo para responderte.</p>
-          </div>
-          <div class="field">
-            <label for="f-service">Servicio que necesitas</label>
-            <select id="f-service" name="service">
-              <option value="">Selecciona una opción</option>
-              <option>Mantenimiento de instalaciones eléctricas comerciales</option>
-              <option>Instalación de sistemas eléctricos comerciales</option>
-              <option>Reparación de tableros eléctricos</option>
-              <option>Instalación de cámaras de seguridad</option>
-              <option>Otro</option>
-            </select>
-          </div>
-          <div class="field">
-            <label for="f-msg">Describe el trabajo</label>
-            <textarea id="f-msg" name="message" rows="4" aria-describedby="f-msg-help"></textarea>
-            <p class="help" id="f-msg-help">Lugar, qué quieres resolver y cuándo lo necesitas.</p>
-          </div>
-          <p class="form-note">Al enviar, se abrirá WhatsApp con tu solicitud ya escrita. Solo tienes que tocar enviar para que la recibamos.</p>
-          <button class="btn btn-primary btn-block" type="submit">Solicitar cotización</button>
-          <p class="status-msg" id="form-status" role="status" aria-live="polite"></p>
-        </form>
-      </div>
-    </section>
-  </main>
-
-  <footer class="site-footer">
-    <div class="wrap foot">
-      <img class="foot-logo" src="assets/ruvolt-logo.jpg" width="1000" height="563" alt="RuVolt, Soluciones Eléctricas">
-      <span>© 2026 RuVolt · Titular del servicio: RuVolt</span>
-      <a href="#top">Volver arriba</a>
-    </div>
-  </footer>
-
-  <script src="main.js" defer></script>
-</body>
-</html>
+<header><div class="wrap nav">
+<a class="brand" href="#inicio"><img src="assets/logo-ruvolt.jpg" alt="Logo RUVolt"><span>RU<b>VOLT</b> · SOLUCIONES ELÉCTRICAS</span></a>
+<nav id="nav"><a href="#inicio">Inicio</a><a href="#servicios">Servicios</a><a href="#empresa">Nosotros</a><a href="#contacto">Contacto</a></nav>
+<a class="navcta" href="https://wa.me/51995283839?text=Hola%20RUVolt%2C%20quiero%20solicitar%20una%20cotizaci%C3%B3n." target="_blank" rel="noopener">Cotizar por WhatsApp ↗</a>
+<button class="menu" id="menu" aria-label="Abrir menú">☰</button>
+</div></header>
+<main>
+<section class="wrap hero" id="inicio">
+<div><div class="eyebrow">Soluciones eléctricas en todo el Perú</div>
+<h1>Potencia para tus proyectos.<br><em>Conexiones</em> que inspiran.</h1>
+<p class="lead">Soluciones eléctricas para hogares, comercios e industria. Instalación, mantenimiento y soporte técnico con enfoque en seguridad, eficiencia y calidad.</p>
+<div class="actions"><a class="btn primary" href="https://wa.me/51995283839?text=Hola%20RUVolt%2C%20quiero%20solicitar%20una%20cotizaci%C3%B3n." target="_blank" rel="noopener">Solicitar cotización <span>↗</span></a><a class="btn secondary" href="#servicios">Conocer servicios</a></div>
+<div class="trust"><span>Atención residencial e industrial</span><span>Cobertura nacional</span><span>Atención coordinada</span></div>
+</div>
+<div class="scene"><canvas id="electric3d" aria-label="Ilustración tridimensional de energía eléctrica"></canvas><div class="orbital"></div><div class="scene-label"><b>RU VOLT / ENERGY SYSTEM</b>Ingeniería · Instalación · Mantenimiento</div></div>
+</section>
+<section id="servicios" class="wrap">
+<div class="section-head"><div class="eyebrow">Qué hacemos</div><h2>Servicios eléctricos<br>para cada necesidad.</h2><p>Atendemos proyectos residenciales e industriales en todo el Perú. Cuéntanos qué necesitas y coordinaremos una evaluación.</p></div>
+<div class="services">
+<article class="service"><div class="ico">⚡</div><h3>Instalaciones eléctricas</h3><p>Instalaciones, ampliaciones y adecuaciones eléctricas para distintos espacios.</p></article>
+<article class="service"><div class="ico">⚙</div><h3>Mantenimiento industrial</h3><p>Mantenimiento preventivo y correctivo de sistemas y equipos eléctricos.</p></article>
+<article class="service"><div class="ico">▦</div><h3>Tableros eléctricos</h3><p>Montaje, revisión, organización y mantenimiento de tableros.</p></article>
+<article class="service"><div class="ico">⌁</div><h3>Diagnóstico y reparación</h3><p>Detección de fallas y atención de problemas en instalaciones eléctricas.</p></article>
+<article class="service"><div class="ico">◈</div><h3>Automatización industrial</h3><p>Soluciones de control y automatización para procesos industriales.</p></article>
+<article class="service"><div class="ico">⌘</div><h3>Cableado y circuitos</h3><p>Canalización, cableado y distribución de circuitos eléctricos.</p></article>
+<article class="service"><div class="ico">☼</div><h3>Iluminación LED</h3><p>Implementación y mejora de sistemas de iluminación eficiente.</p></article>
+<article class="service"><div class="ico">✚</div><h3>Emergencias eléctricas</h3><p>Recepción de solicitudes urgentes y coordinación de atención técnica.</p></article>
+</div></section>
+<section class="band" id="empresa"><div class="wrap band-grid">
+<div><div class="eyebrow">RUVolt · Soluciones eléctricas</div><h2>La energía mueve tu negocio. Nosotros ayudamos a conectarlo.</h2><p>Trabajamos para brindar soluciones claras y adecuadas a cada proyecto, desde una instalación en casa hasta requerimientos de mantenimiento en entornos industriales.</p><div class="ticks"><span>Atención residencial</span><span>Atención industrial</span><span>Proyectos a medida</span><span>Cobertura en Perú</span></div></div>
+<div class="panel"><div class="panel-top"><span>ESQUEMA DE ENERGÍA</span><span class="status">● SISTEMA ACTIVO</span></div><div class="schematic"><svg viewBox="0 0 420 210" fill="none" xmlns="http://www.w3.org/2000/svg"><g stroke="#dba92f" stroke-width="2"><path d="M210 15V65M210 145V190M210 65H95V105M210 65H325V105M95 105V145H210M325 105V145H210"/><circle cx="210" cy="105" r="40" fill="#f6bd3518"/><circle cx="95" cy="105" r="18" fill="#f6bd3518"/><circle cx="325" cy="105" r="18" fill="#f6bd3518"/><path d="M218 77L193 111H211L201 134L231 98H212L218 77Z" fill="#f6bd35" stroke="#f6bd35"/></g><g fill="#f7f8fa" font-family="Arial" font-size="10"><text x="180" y="9">FUENTE</text><text x="65" y="177">CIRCUITO A</text><text x="290" y="177">CIRCUITO B</text><text x="184" y="203">DISTRIBUCIÓN</text></g></svg></div><div class="panel-foot"><span>DISEÑO · CONTROL · SEGURIDAD</span><span>RU VOLT</span></div></div>
+</div></section>
+<section id="contacto" class="wrap"><div class="contact">
+<div><div class="eyebrow">Hablemos de tu proyecto</div><h2>¿Necesitas un servicio eléctrico?</h2><p>Escríbenos por WhatsApp con una breve descripción del trabajo, tu ciudad y, si es posible, algunas fotografías. Te responderemos para coordinar los siguientes pasos.</p><a class="btn primary" href="https://wa.me/51995283839?text=Hola%20RUVolt%2C%20necesito%20informaci%C3%B3n%20sobre%20sus%20servicios." target="_blank" rel="noopener">Contactar ahora ↗</a></div>
+<div class="contact-card"><div class="contact-row"><div class="ico">◉</div><div><small>WhatsApp / Teléfono</small><b>+51 995 283 839</b></div></div><div class="contact-row"><div class="ico">⌖</div><div><small>Zona de atención</small><b>Todo el Perú</b></div></div><div class="contact-row"><div class="ico">⌂</div><div><small>Tipo de clientes</small><b>Residencial e industrial</b></div></div><div class="contact-row"><div class="ico">✉</div><div><small>Solicitudes</small><b>Presupuestos y consultas por WhatsApp</b></div></div></div>
+</div></section>
+</main>
+<footer><div class="wrap foot"><span>© <span id="year"></span> RUVolt · Soluciones Eléctricas. Todos los derechos reservados.</span><span>Conectando tus ideas con energía.</span></div></footer>
+<a class="wa-float" href="https://wa.me/51995283839?text=Hola%20RUVolt%2C%20quiero%20hacer%20una%20consulta." target="_blank" rel="noopener" aria-label="Contactar por WhatsApp">◉ WhatsApp</a>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r152/three.min.js"></script>
+<script>
+document.getElementById('year').textContent=new Date().getFullYear();
+const menu=document.getElementById('menu'),nav=document.getElementById('nav');menu.addEventListener('click',()=>nav.classList.toggle('open'));nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>nav.classList.remove('open')));
+(function(){
+ const canvas=document.getElementById('electric3d'); if(!window.THREE){canvas.parentElement.innerHTML+='<div style="position:absolute;inset:0;display:grid;place-items:center;color:#f6bd35;font-size:80px">⚡</div>';return;}
+ const scene=new THREE.Scene();scene.fog=new THREE.Fog(0x0b0e12,7,17);
+ const camera=new THREE.PerspectiveCamera(42,1,.1,100);camera.position.set(0,1.1,7.4);
+ const renderer=new THREE.WebGLRenderer({canvas,antialias:true,alpha:true});renderer.setPixelRatio(Math.min(devicePixelRatio,2));renderer.setClearColor(0x000000,0);
+ scene.add(new THREE.AmbientLight(0xffffff,.8));const key=new THREE.PointLight(0xffc64b,3,15);key.position.set(2,3,4);scene.add(key);const blue=new THREE.PointLight(0x447dff,2,12);blue.position.set(-3,-1,2);scene.add(blue);
+ const gold=new THREE.MeshStandardMaterial({color:0xe6a91e,metalness:.82,roughness:.22,emissive:0x4b2d00,emissiveIntensity:.35});
+ const silver=new THREE.MeshStandardMaterial({color:0xcbd1da,metalness:.85,roughness:.2});
+ const core=new THREE.Group();scene.add(core);
+ const torus=new THREE.Mesh(new THREE.TorusGeometry(1.48,.045,12,100),gold);torus.rotation.x=Math.PI/2.7;core.add(torus);
+ const sphere=new THREE.Mesh(new THREE.IcosahedronGeometry(.72,2),new THREE.MeshStandardMaterial({color:0x252b35,metalness:.72,roughness:.25,emissive:0x3d2600,emissiveIntensity:.5,wireframe:false}));core.add(sphere);
+ const wire=new THREE.Mesh(new THREE.IcosahedronGeometry(.91,1),new THREE.MeshBasicMaterial({color:0xf5bd35,wireframe:true,transparent:true,opacity:.65}));core.add(wire);
+ const boltShape=new THREE.Shape();boltShape.moveTo(.18,.75);boltShape.lineTo(-.28,.05);boltShape.lineTo(.02,.05);boltShape.lineTo(-.16,-.72);boltShape.lineTo(.42,.02);boltShape.lineTo(.12,.02);boltShape.closePath();
+ const bolt=new THREE.Mesh(new THREE.ExtrudeGeometry(boltShape,{depth:.16,bevelEnabled:true,bevelSegments:3,steps:1,bevelSize:.045,bevelThickness:.04}),new THREE.MeshStandardMaterial({color:0xffc43d,metalness:.65,roughness:.2,emissive:0x8b5100,emissiveIntensity:.7}));bolt.position.set(-.2,-.12,.8);bolt.scale.set(.8,.8,.8);core.add(bolt);
+ const ring2=new THREE.Mesh(new THREE.TorusGeometry(2.05,.012,8,120),new THREE.MeshBasicMaterial({color:0x8c6a28,transparent:true,opacity:.7}));ring2.rotation.x=1.1;ring2.rotation.y=.35;core.add(ring2);
+ const particles=new THREE.Group();scene.add(particles);for(let i=0;i<85;i++){const m=new THREE.Mesh(new THREE.SphereGeometry(.018+Math.random()*.025,8,8),new THREE.MeshBasicMaterial({color:i%3?0xf6bd35:0xa9c8ff,transparent:true,opacity:.7}));const a=Math.random()*Math.PI*2,r=2.1+Math.random()*1.25;m.position.set(Math.cos(a)*r,(Math.random()-.5)*3,Math.sin(a)*r);particles.add(m);}
+ function resize(){const w=canvas.clientWidth,h=canvas.clientHeight;renderer.setSize(w,h,false);camera.aspect=w/h;camera.updateProjectionMatrix();}new ResizeObserver(resize).observe(canvas);resize();
+ let px=0,py=0;canvas.parentElement.addEventListener('pointermove',e=>{const r=canvas.getBoundingClientRect();px=((e.clientX-r.left)/r.width-.5)*.35;py=((e.clientY-r.top)/r.height-.5)*.25;});
+ function animate(t){requestAnimationFrame(animate);core.rotation.y=t*.00022+px;core.rotation.x=Math.sin(t*.0003)*.12+py;wire.rotation.y=-t*.00018;ring2.rotation.z=t*.00012;particles.rotation.y=t*.000025;renderer.render(scene,camera);}requestAnimationFrame(animate);
+})();
+</script>
+</body></html>
