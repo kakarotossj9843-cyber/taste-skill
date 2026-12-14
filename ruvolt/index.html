@@ -50,6 +50,9 @@ footer{border-top:1px solid var(--line);padding:28px 0;color:#89919c;font-size:1
 .service:nth-child(2n) .ico,.detail:nth-child(2n) .detail-art>span,.benefit:nth-child(2n) .ico{animation-delay:-1.8s}
 .service:nth-child(3n) .ico,.detail:nth-child(3n) .detail-art>span{animation-delay:-2.2s;animation-duration:4.8s}
 @media (prefers-reduced-motion: reduce){.brand img,.hero-logo,.ico,.detail-art>span,.schematic svg,.zone-badge svg{animation:none}}
+
+/* Letras que ondulan al desplazar */
+.ch{display:inline-block;will-change:transform}
 </style>
 </head>
 <body>
@@ -217,6 +220,52 @@ const menu=document.getElementById('menu'),nav=document.getElementById('nav');me
  function resize(){const w=canvas.clientWidth,h=canvas.clientHeight;renderer.setSize(w,h,false);camera.aspect=w/h;camera.updateProjectionMatrix();}new ResizeObserver(resize).observe(canvas);resize();
  let px=0,py=0;canvas.parentElement.addEventListener('pointermove',e=>{const r=canvas.getBoundingClientRect();px=((e.clientX-r.left)/r.width-.5)*.35;py=((e.clientY-r.top)/r.height-.5)*.25;});
  function animate(t){requestAnimationFrame(animate);core.rotation.y=t*.00022+px;core.rotation.x=Math.sin(t*.0003)*.12+py;wire.rotation.y=-t*.00018;ring2.rotation.z=t*.00012;particles.rotation.y=t*.000025;renderer.render(scene,camera);}requestAnimationFrame(animate);
+})();
+</script>
+<script>
+(function(){
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  var groups = [];
+  document.querySelectorAll('h1, h2').forEach(function(h){
+    var label = h.innerText.replace(/\s+/g, ' ').trim();
+    var chars = [], idx = 0;
+    (function walk(node){
+      [].slice.call(node.childNodes).forEach(function(n){
+        if (n.nodeType === 3) {
+          var frag = document.createDocumentFragment();
+          n.textContent.split('').forEach(function(c){
+            var sp = document.createElement('span');
+            sp.className = 'ch'; sp.setAttribute('aria-hidden', 'true');
+            sp.textContent = c === ' ' ? '\u00a0' : c;
+            frag.appendChild(sp); chars.push({ el: sp, i: idx++ });
+          });
+          n.parentNode.replaceChild(frag, n);
+        } else if (n.nodeType === 1 && n.tagName !== 'BR') {
+          walk(n);
+        }
+      });
+    })(h);
+    h.setAttribute('aria-label', label);
+    groups.push({ h: h, chars: chars });
+  });
+
+  function update(){
+    var vh = window.innerHeight;
+    groups.forEach(function(g){
+      var r = g.h.getBoundingClientRect();
+      if (r.bottom < 0 || r.top > vh) return;
+      var p = ((r.top + r.height / 2) - vh / 2) / vh;
+      g.chars.forEach(function(c){
+        var y = Math.sin(p * 3 + c.i * 0.45) * 9;
+        c.el.style.transform = 'translateY(' + y.toFixed(2) + 'px)';
+      });
+    });
+  }
+  var ticking = false;
+  window.addEventListener('scroll', function(){
+    if (!ticking) { ticking = true; requestAnimationFrame(function(){ update(); ticking = false; }); }
+  }, { passive: true });
+  update();
 })();
 </script>
 </body></html>
