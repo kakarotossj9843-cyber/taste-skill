@@ -224,7 +224,7 @@ footer{border-top:1px solid var(--line);padding:28px 0;color:#89919c;font-size:1
 <form class="contact-form" id="contactForm" novalidate>
 <div class="form-grid">
 <div class="field"><label for="name">Nombre completo *</label><input id="name" name="name" type="text" placeholder="Tu nombre" required autocomplete="name"></div>
-<div class="field"><label for="phone">Teléfono *</label><input id="phone" name="phone" type="tel" placeholder="Tu teléfono" required autocomplete="tel"></div>
+<div class="field"><label for="phone">Teléfono *</label><input id="phone" name="phone" type="tel" placeholder="Tu teléfono" required autocomplete="tel" inputmode="tel" pattern="[+0-9 ]{7,20}" title="Solo números, por ejemplo 995 283 839"></div>
 <div class="field"><label for="email">Correo electrónico</label><input id="email" name="email" type="email" placeholder="tucorreo@ejemplo.com" autocomplete="email"></div>
 <div class="field"><label for="service">Servicio de interés</label><select id="service" name="service"><option>Instalación eléctrica</option><option>Mantenimiento</option><option>Iluminación LED</option><option>Tablero eléctrico</option><option>Energía solar / respaldo</option><option>Emergencia eléctrica</option><option>Seguridad y videovigilancia</option><option>Otro</option></select></div>
 <div class="field full"><label for="message">Mensaje *</label><textarea id="message" name="message" placeholder="Cuéntanos brevemente qué necesitas..." required></textarea></div>
@@ -326,10 +326,10 @@ const menu=document.getElementById('menu'),nav=document.getElementById('nav');me
 (()=>{const f=document.getElementById("contactForm");if(!f)return;const st=document.getElementById("formStatus"),fl=document.getElementById("files"),WA="51995283839";
 f.addEventListener("submit",async e=>{e.preventDefault();if(!f.checkValidity()){f.reportValidity();return}
 const d=new FormData(f),em=(d.get("email")||"").trim();
-let t=`Hola RuVolt, soy ${d.get("name").trim()} (${d.get("phone").trim()}). Solicito cotización: ${f.service.value}. ${d.get("message").trim()}`;if(em)t+=` Correo: ${em}`;
+let t=`Hola RuVolt, soy ${d.get("name").trim()} (${d.get("phone").trim()}).\nSolicito cotización: ${f.service.value}.\n\nMensaje: ${d.get("message").trim()}`;if(em)t+=`\nCorreo: ${em}`;
 const files=[...fl.files];
 if(files.length&&navigator.canShare&&navigator.canShare({files})){try{await navigator.share({text:t,files});f.reset();st.hidden=false;st.textContent="Listo. Elige WhatsApp y el contacto de RuVolt para enviar tu mensaje con los archivos.";return}catch(err){if(err.name==="AbortError")return}}
 window.open(`https://wa.me/${WA}?text=${encodeURIComponent(t)}`,"_blank","noopener");st.hidden=false;
-st.textContent=files.length?"Se abrió WhatsApp con tu mensaje. Adjunta tus fotos o videos en el chat antes de enviar.":"Se abrió WhatsApp con tu mensaje. Revísalo y envíalo para completar tu solicitud.";f.reset()})})();
+st.textContent=files.length?"Se abrió WhatsApp con tu mensaje. Toca el icono 📎 del chat y adjunta tus fotos o videos antes de enviar.":"Se abrió WhatsApp con tu mensaje. Revísalo y envíalo para completar tu solicitud.";f.reset()})})();
 </script>
 </body></html>
