@@ -323,7 +323,7 @@ const menu=document.getElementById('menu'),nav=document.getElementById('nav');me
 })();
 </script>
 <script>
-(()=>{const f=document.getElementById("contactForm");if(!f)return;const st=document.getElementById("formStatus"),fl=document.getElementById("files"),WA="51995283839",UPLOAD_URL="";
+(()=>{const f=document.getElementById("contactForm");if(!f)return;const st=document.getElementById("formStatus"),fl=document.getElementById("files"),WA="51995283839",UPLOAD_URL="https://plain-dream-777.raulvilela654-rrv.workers.dev/";
 f.addEventListener("submit",async e=>{e.preventDefault();if(!f.checkValidity()){f.reportValidity();return}
 const d=new FormData(f),em=(d.get("email")||"").trim();
 let t=`Hola RuVolt, soy ${d.get("name").trim()} (${d.get("phone").trim()}).\nSolicito cotización: ${f.service.value}.\n\nMensaje: ${d.get("message").trim()}`;if(em)t+=`\nCorreo: ${em}`;
