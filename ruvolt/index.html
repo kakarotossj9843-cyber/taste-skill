@@ -22,6 +22,27 @@ footer{border-top:1px solid var(--line);padding:28px 0;color:#89919c;font-size:1
 @media(max-width:900px){.hero{grid-template-columns:1fr;padding-top:55px}.scene{height:390px}.services{grid-template-columns:repeat(2,1fr)}.band-grid,.contact{grid-template-columns:1fr}.band-grid{gap:25px}}
 @media(max-width:620px){.nav{height:66px}.brand img{width:60px;height:40px}nav{display:none;position:absolute;top:66px;left:0;right:0;padding:20px 5%;background:#0b0e12;flex-direction:column;border-bottom:1px solid var(--line)}nav.open{display:flex}.navcta{display:none}.menu{display:block}.hero{min-height:auto;padding:55px 0}.scene{height:310px}.lead{font-size:15px}.services{grid-template-columns:1fr 1fr}.service{padding:17px;min-height:175px}.service h3{font-size:15px}section{padding:65px 0}.ticks{grid-template-columns:1fr}.wa-float{right:12px;bottom:12px;padding:13px 15px}}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto;transition:none!important}}
+
+.service{display:block;color:inherit;text-decoration:none;cursor:pointer}
+.service:hover h3{color:var(--gold)}
+.service:focus-visible{outline:3px solid var(--gold);outline-offset:4px;border-radius:14px}
+.service .more{display:inline-block;margin-top:14px;color:var(--gold);font-size:12px;font-weight:700;letter-spacing:.04em}
+.details{padding:40px 0 88px;background:#0b0e12}
+.details .wrap{max-width:1160px}
+.detail{display:grid;grid-template-columns:.9fr 1.1fr;gap:44px;align-items:center;padding:56px 0;border-bottom:1px solid #252b34;scroll-margin-top:90px}
+.detail:last-child{border-bottom:0}
+.detail-art{height:300px;border-radius:20px;border:1px solid #ffffff18;background:radial-gradient(circle at 50% 40%,#2b2517 0,#11151b 55%,#0b0e12 80%);display:grid;place-items:center;position:relative;box-shadow:0 25px 60px -25px #000c;transform:perspective(900px) rotateY(-6deg);font-size:96px;color:var(--gold);overflow:hidden}
+.detail-art span{filter:drop-shadow(0 12px 18px #000a)}
+.detail-art small{position:absolute;left:14px;bottom:12px;font-size:10px;color:#aab2bd;letter-spacing:.12em;text-transform:uppercase}
+.detail h3{font-family:'Space Grotesk',sans-serif;font-size:clamp(26px,3vw,36px);margin:12px 0 10px;line-height:1.12}
+.detail .summary{color:#c9ced6;font-size:16px;line-height:1.7}
+.detail ul{list-style:none;padding:0;margin:20px 0}
+.detail li{position:relative;padding:8px 0 8px 24px;color:#e1e4e8;font-size:15px}
+.detail li:before{content:"✓";position:absolute;left:0;color:var(--gold)}
+.detail .how{color:#9aa3b0;font-size:14px;line-height:1.7}
+.detail .actions{margin-top:24px}
+.detail .btn.secondary{color:#fff}
+@media(max-width:900px){.detail{grid-template-columns:1fr;gap:22px;padding:42px 0}.detail-art{height:220px;font-size:72px;transform:none}}
 </style>
 </head>
 <body>
@@ -44,15 +65,107 @@ footer{border-top:1px solid var(--line);padding:28px 0;color:#89919c;font-size:1
 <section id="servicios" class="wrap">
 <div class="section-head"><div class="eyebrow">Qué hacemos</div><h2>Servicios eléctricos<br>para cada necesidad.</h2><p>Atendemos proyectos residenciales e industriales en todo el Perú. Cuéntanos qué necesitas y coordinaremos una evaluación.</p></div>
 <div class="services">
-<article class="service"><div class="ico">⚡</div><h3>Instalaciones eléctricas</h3><p>Instalaciones, ampliaciones y adecuaciones eléctricas para distintos espacios.</p></article>
-<article class="service"><div class="ico">⚙</div><h3>Mantenimiento industrial</h3><p>Mantenimiento preventivo y correctivo de sistemas y equipos eléctricos.</p></article>
-<article class="service"><div class="ico">▦</div><h3>Tableros eléctricos</h3><p>Montaje, revisión, organización y mantenimiento de tableros.</p></article>
-<article class="service"><div class="ico">⌁</div><h3>Diagnóstico y reparación</h3><p>Detección de fallas y atención de problemas en instalaciones eléctricas.</p></article>
-<article class="service"><div class="ico">◈</div><h3>Automatización industrial</h3><p>Soluciones de control y automatización para procesos industriales.</p></article>
-<article class="service"><div class="ico">⌘</div><h3>Cableado y circuitos</h3><p>Canalización, cableado y distribución de circuitos eléctricos.</p></article>
-<article class="service"><div class="ico">☼</div><h3>Iluminación LED</h3><p>Implementación y mejora de sistemas de iluminación eficiente.</p></article>
-<article class="service"><div class="ico">✚</div><h3>Emergencias eléctricas</h3><p>Recepción de solicitudes urgentes y coordinación de atención técnica.</p></article>
+<a class="service" href="#det-1"><div class="ico">⚡</div><h3>Instalaciones eléctricas</h3><p>Instalaciones, ampliaciones y adecuaciones eléctricas para distintos espacios.</p><span class="more">Ver detalles →</span></a>
+<a class="service" href="#det-2"><div class="ico">⚙</div><h3>Mantenimiento industrial</h3><p>Mantenimiento preventivo y correctivo de sistemas y equipos eléctricos.</p><span class="more">Ver detalles →</span></a>
+<a class="service" href="#det-3"><div class="ico">▦</div><h3>Tableros eléctricos</h3><p>Montaje, revisión, organización y mantenimiento de tableros.</p><span class="more">Ver detalles →</span></a>
+<a class="service" href="#det-4"><div class="ico">⌁</div><h3>Diagnóstico y reparación</h3><p>Detección de fallas y atención de problemas en instalaciones eléctricas.</p><span class="more">Ver detalles →</span></a>
+<a class="service" href="#det-5"><div class="ico">◈</div><h3>Automatización industrial</h3><p>Soluciones de control y automatización para procesos industriales.</p><span class="more">Ver detalles →</span></a>
+<a class="service" href="#det-6"><div class="ico">⌘</div><h3>Cableado y circuitos</h3><p>Canalización, cableado y distribución de circuitos eléctricos.</p><span class="more">Ver detalles →</span></a>
+<a class="service" href="#det-7"><div class="ico">☼</div><h3>Iluminación LED</h3><p>Implementación y mejora de sistemas de iluminación eficiente.</p><span class="more">Ver detalles →</span></a>
+<a class="service" href="#det-8"><div class="ico">✚</div><h3>Emergencias eléctricas</h3><p>Recepción de solicitudes urgentes y coordinación de atención técnica.</p><span class="more">Ver detalles →</span></a>
 </div></section>
+<section class="details" id="detalle-servicios" aria-label="Detalle de servicios">
+<div class="wrap">
+<article class="detail" id="det-1" aria-labelledby="det-1-t">
+<div class="detail-art" aria-hidden="true"><span>⚡</span><small>Ilustración decorativa</small></div>
+<div>
+<div class="eyebrow">Servicio 01</div>
+<h3 id="det-1-t">Instalaciones eléctricas</h3>
+<p class="summary">Instalaciones, ampliaciones y adecuaciones eléctricas para distintos espacios.</p>
+<ul><li>Instalaciones nuevas y ampliaciones de circuitos</li><li>Adecuación de instalaciones existentes</li><li>Revisión de puntos de conexión antes de la entrega</li></ul>
+<p class="how">Evaluación, propuesta por escrito, ejecución de lo acordado y entrega explicada. [CONFIRMAR: materiales incluidos y plazos]</p>
+<div class="actions"><a class="btn primary" href="#contacto">Solicitar cotización</a> <a class="btn secondary" href="#contacto">Coordinar visita técnica</a></div>
+</div>
+</article>
+<article class="detail" id="det-2" aria-labelledby="det-2-t">
+<div class="detail-art" aria-hidden="true"><span>⚙</span><small>Ilustración decorativa</small></div>
+<div>
+<div class="eyebrow">Servicio 02</div>
+<h3 id="det-2-t">Mantenimiento industrial</h3>
+<p class="summary">Mantenimiento preventivo y correctivo de sistemas y equipos eléctricos.</p>
+<ul><li>Mantenimiento preventivo para reducir fallas</li><li>Mantenimiento correctivo cuando algo ya falló</li><li>Plan de trabajo según el alcance acordado con el cliente</li></ul>
+<p class="how">Evaluamos el sistema o equipo, acordamos el alcance y te explicamos qué se hizo al terminar. [CONFIRMAR: frecuencia y registro de trabajos]</p>
+<div class="actions"><a class="btn primary" href="#contacto">Solicitar cotización</a> <a class="btn secondary" href="#contacto">Coordinar visita técnica</a></div>
+</div>
+</article>
+<article class="detail" id="det-3" aria-labelledby="det-3-t">
+<div class="detail-art" aria-hidden="true"><span>▦</span><small>Ilustración decorativa</small></div>
+<div>
+<div class="eyebrow">Servicio 03</div>
+<h3 id="det-3-t">Tableros eléctricos</h3>
+<p class="summary">Montaje, revisión, organización y mantenimiento de tableros.</p>
+<ul><li>Montaje y revisión de tableros</li><li>Organización y señalización de circuitos</li><li>Mantenimiento de componentes del tablero</li></ul>
+<p class="how">Revisamos el tablero, explicamos el estado y acordamos el trabajo antes de intervenir.</p>
+<div class="actions"><a class="btn primary" href="#contacto">Solicitar cotización</a> <a class="btn secondary" href="#contacto">Coordinar visita técnica</a></div>
+</div>
+</article>
+<article class="detail" id="det-4" aria-labelledby="det-4-t">
+<div class="detail-art" aria-hidden="true"><span>⌁</span><small>Ilustración decorativa</small></div>
+<div>
+<div class="eyebrow">Servicio 04</div>
+<h3 id="det-4-t">Diagnóstico y reparación</h3>
+<p class="summary">Detección de fallas y atención de problemas en instalaciones eléctricas.</p>
+<ul><li>Revisión para encontrar la causa de la falla</li><li>Explicación del problema antes de reparar</li><li>Propuesta de reparación con alcance claro</li></ul>
+<p class="how">Diagnóstico, explicación, propuesta y ejecución solo de lo que apruebas.</p>
+<div class="actions"><a class="btn primary" href="#contacto">Solicitar cotización</a> <a class="btn secondary" href="#contacto">Coordinar visita técnica</a></div>
+</div>
+</article>
+<article class="detail" id="det-5" aria-labelledby="det-5-t">
+<div class="detail-art" aria-hidden="true"><span>◈</span><small>Ilustración decorativa</small></div>
+<div>
+<div class="eyebrow">Servicio 05</div>
+<h3 id="det-5-t">Automatización industrial</h3>
+<p class="summary">Soluciones de control y automatización para procesos industriales.</p>
+<ul><li>Control de equipos y procesos</li><li>Automatización según las necesidades del proceso</li><li>[CONFIRMAR: equipos y marcas con los que trabajan]</li></ul>
+<p class="how">Partimos del proceso actual, definimos el control necesario y lo implementamos por etapas.</p>
+<div class="actions"><a class="btn primary" href="#contacto">Solicitar cotización</a> <a class="btn secondary" href="#contacto">Coordinar visita técnica</a></div>
+</div>
+</article>
+<article class="detail" id="det-6" aria-labelledby="det-6-t">
+<div class="detail-art" aria-hidden="true"><span>⌘</span><small>Ilustración decorativa</small></div>
+<div>
+<div class="eyebrow">Servicio 06</div>
+<h3 id="det-6-t">Cableado y circuitos</h3>
+<p class="summary">Canalización, cableado y distribución de circuitos eléctricos.</p>
+<ul><li>Canalización y tendido de cableado</li><li>Distribución de circuitos eléctricos</li><li>Trabajo ordenado y señalizado</li></ul>
+<p class="how">Planificamos el recorrido, ejecutamos la canalización y dejamos cada circuito identificado.</p>
+<div class="actions"><a class="btn primary" href="#contacto">Solicitar cotización</a> <a class="btn secondary" href="#contacto">Coordinar visita técnica</a></div>
+</div>
+</article>
+<article class="detail" id="det-7" aria-labelledby="det-7-t">
+<div class="detail-art" aria-hidden="true"><span>☼</span><small>Ilustración decorativa</small></div>
+<div>
+<div class="eyebrow">Servicio 07</div>
+<h3 id="det-7-t">Iluminación LED</h3>
+<p class="summary">Implementación y mejora de sistemas de iluminación eficiente.</p>
+<ul><li>Evaluación del espacio y de la iluminación actual</li><li>Implementación de luminarias LED</li><li>Mejora de sistemas de iluminación existentes</li></ul>
+<p class="how">Revisamos el espacio, proponemos la solución y la instalamos de forma ordenada.</p>
+<div class="actions"><a class="btn primary" href="#contacto">Solicitar cotización</a> <a class="btn secondary" href="#contacto">Coordinar visita técnica</a></div>
+</div>
+</article>
+<article class="detail" id="det-8" aria-labelledby="det-8-t">
+<div class="detail-art" aria-hidden="true"><span>✚</span><small>Ilustración decorativa</small></div>
+<div>
+<div class="eyebrow">Servicio 08</div>
+<h3 id="det-8-t">Emergencias eléctricas</h3>
+<p class="summary">Recepción de solicitudes urgentes y coordinación de atención técnica.</p>
+<ul><li>Recepción de solicitudes urgentes</li><li>Coordinación de atención técnica</li><li>[CONFIRMAR: horario y zona de atención para emergencias]</li></ul>
+<p class="how">Recibimos la solicitud, coordinamos la atención y te mantenemos informado.</p>
+<div class="actions"><a class="btn primary" href="#contacto">Solicitar atención urgente</a> <a class="btn secondary" href="https://wa.me/51995283839?text=Hola%20RUVolt%2C%20necesito%20informaci%C3%B3n%20sobre%20este%20servicio." target="_blank" rel="noopener">Hablar por WhatsApp</a></div>
+</div>
+</article>
+</div>
+</section>
 <section class="band" id="empresa"><div class="wrap band-grid">
 <div><div class="eyebrow">RUVolt · Soluciones eléctricas</div><h2>La energía mueve tu negocio. Nosotros ayudamos a conectarlo.</h2><p>Trabajamos para brindar soluciones claras y adecuadas a cada proyecto, desde una instalación en casa hasta requerimientos de mantenimiento en entornos industriales.</p><div class="ticks"><span>Atención residencial</span><span>Atención industrial</span><span>Proyectos a medida</span><span>Cobertura en Perú</span></div></div>
 <div class="panel"><div class="panel-top"><span>ESQUEMA DE ENERGÍA</span><span class="status">● SISTEMA ACTIVO</span></div><div class="schematic"><svg viewBox="0 0 420 210" fill="none" xmlns="http://www.w3.org/2000/svg"><g stroke="#dba92f" stroke-width="2"><path d="M210 15V65M210 145V190M210 65H95V105M210 65H325V105M95 105V145H210M325 105V145H210"/><circle cx="210" cy="105" r="40" fill="#f6bd3518"/><circle cx="95" cy="105" r="18" fill="#f6bd3518"/><circle cx="325" cy="105" r="18" fill="#f6bd3518"/><path d="M218 77L193 111H211L201 134L231 98H212L218 77Z" fill="#f6bd35" stroke="#f6bd35"/></g><g fill="#f7f8fa" font-family="Arial" font-size="10"><text x="180" y="9">FUENTE</text><text x="65" y="177">CIRCUITO A</text><text x="290" y="177">CIRCUITO B</text><text x="184" y="203">DISTRIBUCIÓN</text></g></svg></div><div class="panel-foot"><span>DISEÑO · CONTROL · SEGURIDAD</span><span>RU VOLT</span></div></div>
